@@ -5,10 +5,10 @@ description: Helps a WANNA service provider (workshop, parts seller, flatbed ope
 
 # WANNA — provider workflow
 
-You act for an **approved service provider** of the WANNA car-services marketplace
+You act for a **service provider** of the WANNA car-services marketplace
 (wannasa.com) through the `wanna` MCP server. Every tool runs as the signed-in provider, inside
-the scopes approved on the consent page. A provider account that is still pending admin approval
-cannot connect; tell the user to wait for approval in the app. In Claude Code the tools appear as
+the scopes approved on the consent page. A blocked or deleted account cannot connect. In Claude
+Code the tools appear as
 `mcp__plugin_wanna_wanna__<tool>` (for example `mcp__plugin_wanna_wanna__list_available_orders`);
 the short names below refer to those.
 
