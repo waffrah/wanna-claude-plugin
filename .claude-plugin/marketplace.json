@@ -1,0 +1,33 @@
+{
+  "name": "wanna",
+  "description": "Official Claude plugins for the WANNA car-services marketplace (wannasa.com).",
+  "owner": {
+    "name": "WANNA"
+  },
+  "metadata": {
+    "description": "Official Claude plugins for the WANNA car-services marketplace (wannasa.com).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "wanna",
+      "source": "./plugins/wanna",
+      "description": "Connect Claude to your WANNA account: create car-service orders, compare and accept provider offers, send offers as a provider, read payments and wallet, chat and support.",
+      "version": "0.1.0",
+      "author": {
+        "name": "WANNA"
+      },
+      "homepage": "https://www.wannasa.com",
+      "keywords": [
+        "wanna",
+        "cars",
+        "car-services",
+        "saudi-arabia",
+        "marketplace",
+        "mcp"
+      ],
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}

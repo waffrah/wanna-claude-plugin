@@ -1,0 +1,26 @@
+{
+  "name": "wanna",
+  "version": "0.1.0",
+  "description": "Connect Claude to your WANNA account (wannasa.com). Clients create car-service orders, compare and accept provider offers, and read payments; providers find orders, send offers, complete jobs, and read wallet earnings. Payments are read-only; every change is confirmed first.",
+  "author": {
+    "name": "WANNA",
+    "email": "customswanna@gmail.com",
+    "url": "https://www.wannasa.com"
+  },
+  "homepage": "https://www.wannasa.com",
+  "repository": "https://github.com/waffrah/wanna-claude-plugin",
+  "keywords": [
+    "wanna",
+    "cars",
+    "car-services",
+    "saudi-arabia",
+    "marketplace",
+    "mcp"
+  ],
+  "license": "MIT",
+  "displayName": "WANNA",
+  "privacyPolicyUrl": "https://www.wannasa.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://www.wannasa.com/en/terms",
+  "supportUrl": "mailto:customswanna@gmail.com",
+  "documentationUrl": "https://github.com/waffrah/wanna-claude-plugin#readme"
+}
